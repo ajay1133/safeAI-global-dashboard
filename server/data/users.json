@@ -1,0 +1,6 @@
+[
+    {"user_id": 1,"name": "test user 1","email": "testUser1@test.com","role":"admin","status":1},
+    {"user_id": 2,"name": "test user 2","email": "testUser2@test.com","role":"admin","status":1},
+    {"user_id": 3,"name": "test user 3","email": "testUser3@test.com","role":"user","status":1},
+    {"user_id": 4,"name": "test user 4","email": "testUser4@test.com","role":"user","status":0}
+]
